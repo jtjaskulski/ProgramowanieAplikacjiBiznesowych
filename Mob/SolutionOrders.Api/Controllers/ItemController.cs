@@ -1,14 +1,14 @@
 ﻿using MediatR;
 using Microsoft.AspNetCore.Mvc;
-using SolutionOrders.Api.Features.Messages.Commands;
-using SolutionOrders.Api.Features.Messages.DTOs;
-using SolutionOrders.Api.Features.Messages.Queries;
+using SolutionOrders.Api.Features.Items.Messages.Commands;
+using SolutionOrders.Api.Features.Items.Messages.DTOs;
+using SolutionOrders.Api.Features.Items.Messages.Queries;
 
 namespace SolutionOrders.Api.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    public class ItemsController(IMediator mediator) : ControllerBase
+    public class ItemController(IMediator mediator) : ControllerBase
     {
         [HttpGet]
         [ProducesResponseType(typeof(IEnumerable<ItemDto>), StatusCodes.Status200OK)]

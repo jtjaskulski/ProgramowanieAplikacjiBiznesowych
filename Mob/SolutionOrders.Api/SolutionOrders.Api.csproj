@@ -28,4 +28,13 @@
     <ProjectReference Include="..\SolutionOrdersAspire\SolutionOrders.Data\SolutionOrders.Data.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Features\Categories\Handlers\Commands\" />
+    <Folder Include="Features\Categories\Messages\Commands\" />
+    <Folder Include="Features\Categories\Services\" />
+    <Folder Include="Features\UnitOfMeasurements\Handlers\Commands\" />
+    <Folder Include="Features\UnitOfMeasurements\Messages\Commands\" />
+    <Folder Include="Features\UnitOfMeasurements\Services\" />
+  </ItemGroup>
+
 </Project>
